@@ -8,6 +8,12 @@ This Python-based tool is designed for transcribing YouTube videos and playlists
 |:--:| 
 | *Bulk Transcripts Have Never Been This Easy!* |
 
+### Related skill
+
+The [YouTube transcription skill](https://jeffreys-skills.md/skills/transcribing-youtube-videos?utm_source=github&utm_campaign=bulk_transcribe_youtube_videos_from_playlist) on Jeffrey's Skills.md teaches Claude Code, Codex and other
+coding agents to transcribe videos, playlists and podcasts on your own machine, with links that open the video at the second a line is spoken.
+It needs a paid subscription; this project works without it.
+
 ## Functional Overview
 
 ### Core Components
